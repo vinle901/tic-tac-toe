@@ -1,0 +1,81 @@
+body {
+font-family: Arial, sans-serif;
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+background-color: #f0f0f0;
+margin: 0;
+}
+
+
+.game-container {
+text-align: center;
+background-color: #fff;
+padding: 20px;
+border-radius: 10px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+max-width: 400px;
+width: 100%;
+}
+
+
+h1 {
+margin-bottom: 20px;
+}
+
+
+.player-inputs input {
+padding: 5px 10px;
+margin: 5px;
+width: 40%;
+}
+
+
+.player-inputs button {
+padding: 5px 15px;
+margin-top: 10px;
+cursor: pointer;
+}
+
+
+.gameboard {
+display: grid;
+grid-template-columns: repeat(3, 100px);
+grid-template-rows: repeat(3, 100px);
+gap: 5px;
+justify-content: center;
+margin: 20px 0;
+}
+
+
+.cell {
+background-color: #e0e0e0;
+display: flex;
+justify-content: center;
+align-items: center;
+font-size: 2em;
+cursor: pointer;
+border-radius: 5px;
+}
+
+
+.cell:hover {
+background-color: #d0d0d0;
+}
+
+
+.game-info {
+margin-top: 10px;
+}
+
+
+.game-info p {
+margin: 5px 0;
+}
+
+
+#restartBtn {
+padding: 5px 15px;
+cursor: pointer;
+}
